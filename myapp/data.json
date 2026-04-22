@@ -1,0 +1,22 @@
+[
+  {
+    "id": "1",
+    "name": "Caffe Mocha",
+    "type": "Deep Foam",
+    "price": 4.53,
+    "rating": 4.8,
+    "reviews": 230,
+    "description": "A cappuccino is an approximately 150 ml (5 oz) beverage, with 25 ml of espresso coffee and 85ml of fresh milk the foam...",
+    "image": "https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=500&q=80"
+  },
+  {
+    "id": "2",
+    "name": "Flat White",
+    "type": "Espresso",
+    "price": 3.53,
+    "rating": 4.8,
+    "reviews": 120,
+    "description": "Flat white is an espresso-based coffee beverage consisting of espresso with microfoam.",
+    "image": "https://images.unsplash.com/photo-1579992357154-faf4bde95b3d?w=500&q=80"
+  }
+]
